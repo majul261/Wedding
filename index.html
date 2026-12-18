@@ -3,166 +3,40 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shaik Imran ❤ Dr. Noor-e-Ayeen</title>
-<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Poppins:wght@400;600;700&family=Amiri&display=swap" rel="stylesheet">
+<title>Shaik Imran & Dr. Noor-e-Ayeen</title>
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Poppins:wght@400;600;700&family=Amiri&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:'Cormorant Garamond',serif;text-align:center;color:#445522;overflow-x:hidden;background:linear-gradient(160deg,#fffdf5 0%,#fdf6e9 30%,#f6ecd7 55%,#efe3f2 80%,#fffdf5 100%)}
-#cover{position:fixed;inset:0;z-index:20;display:flex;justify-content:center;align-items:center;padding:20px;transition:1.4s;transform-origin:left;background:radial-gradient(circle at 20% 15%,rgba(212,175,55,.35),transparent 35%),radial-gradient(circle at 85% 85%,rgba(91,20,95,.22),transparent 40%),linear-gradient(160deg,#fffdf5,#f9efdb 45%,#e9dcef)}
+body{font-family:'Cormorant Garamond',serif;text-align:center;color:#333;background:#f4f4f4;overflow-x:hidden}
+
+/* COVER EXACTLY LIKE PHOTO */
+#cover{position:fixed;inset:0;z-index:20;background:#eeeeee;display:flex;justify-content:center;align-items:center;padding:14px;transition:1.4s;transform-origin:left}
 #cover.open{transform:perspective(1300px) rotateY(-105deg);opacity:0;pointer-events:none}
-.frame{width:100%;max-width:430px;padding:40px 22px;border:2px solid #5b145f;outline:1px solid #c9a227;outline-offset:7px;border-radius:190px 190px 26px 26px;background:rgba(255,255,255,.72);box-shadow:0 22px 50px rgba(91,20,95,.22)}
-.bismillah{font-family:'Amiri',serif;font-size:31px;color:#5b145f;line-height:1.7}
-.english{font-family:'Poppins',sans-serif;font-weight:600;font-size:13px;color:#5b145f;margin-top:6px}
-.wedding{font-family:'Pinyon Script',cursive;font-size:52px;color:#445522;line-height:1.25;margin-top:14px}
-.names{font-family:'Pinyon Script',cursive;font-size:56px;line-height:1.3;color:#5b145f}
-.with{font-family:'Great Vibes',cursive;font-size:32px;color:#445522}
-.gold-line{width:140px;height:2px;background:linear-gradient(90deg,transparent,#c9a227,#5b145f,#c9a227,transparent);margin:16px auto}
-.btn{margin-top:20px;background:linear-gradient(135deg,#5b145f,#7b2a80);color:#fff;border:1px solid #c9a227;padding:15px 34px;border-radius:50px;font-family:'Poppins',sans-serif;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 12px 26px rgba(91,20,95,.35);animation:pulse 1.8s infinite}
+.card-cover{position:relative;width:100%;max-width:420px;min-height:94vh;background:#fff;overflow:hidden;box-shadow:0 24px 55px rgba(0,0,0,.22);display:flex;justify-content:center;align-items:center}
+.blob{position:absolute;background:radial-gradient(circle at 35% 35%,#0a7a5c,#064e3b 55%,#033527);border-radius:58% 42% 65% 35% / 45% 60% 40% 55%}
+.blob-tr1{width:260px;height:210px;top:-85px;right:-70px;transform:rotate(25deg)}
+.blob-tr2{width:90px;height:110px;top:105px;right:-28px}
+.blob-tr3{width:34px;height:58px;top:92px;right:72px;border-radius:50% 50% 60% 60%}
+.blob-bl1{width:250px;height:230px;bottom:-95px;left:-75px;transform:rotate(-18deg)}
+.blob-bl2{width:120px;height:95px;bottom:-35px;left:105px}
+.gold-splash{position:absolute;color:#c9a227;font-size:22px;letter-spacing:8px;opacity:.9}
+.splash-tr{top:18px;right:95px}
+.splash-bl{bottom:22px;left:95px}
+.side-bar{position:absolute;top:50%;width:42px;height:72px;background:#064e3b;transform:translateY(-50%)}
+.side-left{left:0}.side-right{right:0}
+.gold-frame{position:relative;z-index:3;width:calc(100% - 84px);min-height:82vh;border:2px solid #c9a227;padding:42px 18px 34px;display:flex;flex-direction:column;justify-content:center;background:rgba(255,255,255,.88)}
+.bismillah{font-family:'Amiri',serif;font-size:25px;color:#064e3b;line-height:1.6;margin-bottom:14px}
+.cover-names{font-family:'Alex Brush',cursive;font-size:58px;font-weight:400;line-height:1.18;color:#b9975b}
+.cover-and{font-family:'Alex Brush',cursive;font-size:42px;line-height:1.1;color:#b9975b}
+.cover-details{margin-top:28px;font-size:16px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;line-height:1.9;color:#333}
+.date-row{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:28px;text-transform:uppercase}
+.date-row small{font-size:15px;letter-spacing:1px}
+.date-mid{border-left:1px solid #333;border-right:1px solid #333;padding:2px 14px;line-height:1.15}
+.date-mid small{display:block;font-size:13px}
+.date-mid span{font-size:34px;font-weight:600}
+.follow{font-family:'Alex Brush',cursive;font-size:36px;color:#222;margin-top:24px}
+.btn{margin:24px auto 0;background:#064e3b;color:#fff;border:1px solid #c9a227;padding:14px 32px;border-radius:50px;font-family:'Poppins',sans-serif;font-size:15px;font-weight:700;cursor:pointer;box-shadow:0 12px 26px rgba(6,78,59,.3);animation:pulse 1.8s infinite}
 @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
-.petal{position:fixed;top:-30px;z-index:5;pointer-events:none;animation:fall linear infinite}
-@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-section{padding:62px 20px;background:radial-gradient(circle at 10% 10%,rgba(201,162,39,.18),transparent 32%),radial-gradient(circle at 90% 90%,rgba(91,20,95,.13),transparent 36%),linear-gradient(170deg,rgba(255,253,245,.96),rgba(249,239,219,.96),rgba(240,228,244,.96))}
-h2{font-family:'Pinyon Script',cursive;font-size:54px;font-weight:400;color:#445522;line-height:1.25}
-.host{font-family:'Great Vibes',cursive;font-size:46px;color:#5b145f;line-height:1.3}
-.bold{font-family:'Poppins',sans-serif;font-weight:700;font-size:16px;color:#445522}
-.solicit{font-size:25px;font-style:italic;font-weight:600;line-height:1.45;max-width:560px;margin:18px auto}
-.photo-wrap{width:270px;height:360px;margin:26px auto;padding:8px;border:2px solid #c9a227;outline:1px solid #5b145f;outline-offset:5px;border-radius:150px 150px 24px 24px;background:#fff;box-shadow:0 18px 42px rgba(91,20,95,.22)}
-.photo{width:100%;height:100%;object-fit:cover;border-radius:145px 145px 18px 18px;display:block}
-.card{background:linear-gradient(160deg,rgba(255,255,255,.96),rgba(253,246,233,.96),rgba(243,232,247,.96));max-width:560px;margin:24px auto;padding:34px 22px;border-radius:30px;border:1px solid #c9a227;box-shadow:0 16px 38px rgba(91,20,95,.16)}
-.big-name{font-family:'Pinyon Script',cursive;font-size:54px;line-height:1.3;color:#5b145f}
-.qual{font-family:'Poppins',sans-serif;font-size:15px;font-weight:600;color:#445522}
-.family{font-size:21px;font-weight:600;line-height:1.5;margin-top:8px}
-.family b{color:#5b145f}
-.card h3{font-family:'Great Vibes',cursive;font-size:44px;font-weight:400;color:#5b145f}
-.date{font-size:26px;font-weight:700;color:#445522;margin:10px 0;line-height:1.4}
-.place{font-size:22px;font-weight:600;line-height:1.5}
-#countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}
-.box{width:78px;padding:16px 5px;border-radius:20px;background:linear-gradient(160deg,#fff,#f6ecd7,#eadcf0);border:1px solid #c9a227;color:#5b145f;box-shadow:0 10px 24px rgba(91,20,95,.16);font-family:'Poppins',sans-serif}
-.box span{display:block;font-size:30px;font-weight:700}
-a.button{display:inline-flex;align-items:center;gap:10px;margin-top:18px;text-decoration:none;padding:15px 30px;border-radius:50px;font-family:'Poppins',sans-serif;font-weight:700;font-size:16px;box-shadow:0 12px 26px rgba(0,0,0,.18)}
-a.map{background:linear-gradient(135deg,#5b145f,#7b2a80);color:#fff;border:1px solid #c9a227}
-a.whatsapp{background:linear-gradient(135deg,#25D366,#128C7E);color:#fff}
-.whatsapp svg{width:26px;height:26px;fill:#fff}
-.insha{display:inline-block;border:2px solid #5b145f;border-radius:16px;padding:5px 18px;font-family:'Great Vibes',cursive;font-size:34px;color:#5b145f;background:rgba(255,255,255,.7)}
-.dua{font-family:'Amiri',serif;font-size:29px;line-height:1.9;color:#5b145f}
-.blessing{font-family:'Pinyon Script',cursive;font-size:50px;line-height:1.35;color:#5b145f}
-</style>
-</head>
-<body>
 
-<div id="cover">
-  <div class="frame">
-    <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
-    <p class="english">In the name of ALLAH the most Beneficent and Merciful</p>
-    <div class="wedding">Wedding Invitation</div>
-    <div class="gold-line"></div>
-    <div class="names">Shaik Imran</div>
-    <div class="with">With</div>
-    <div class="names">Dr. Noor-e-Ayeen</div>
-    <div class="gold-line"></div>
-    <p class="bold">26 • 12 • 2026 • Kadapa</p>
-    <button class="btn" onclick="openInvitation()">💌 Tap To Open</button>
-  </div>
-</div>
-
-<section>
-  <p class="english">In the name of ALLAH the most Beneficent and Merciful</p>
-  <h2>Wedding Invitation</h2>
-  <div class="host">Mr. Shaik Jabiulla</div>
-  <p class="bold">Vijayadurga Colony, Kadapa.</p>
-
-  <div class="photo-wrap"><img class="photo" src="couple.jpg" alt="Shaik Imran and Dr. Noor-e-Ayeen"></div>
-
-  <p class="solicit">Solicit your presence with family &amp; friends on the auspicious occasion of the marriage of our eldest son</p>
-</section>
-
-<section>
-  <div class="card">
-    <div class="big-name">Shaik Imran, <span class="qual">M.Sc., B.Ed.,</span></div>
-    <p class="family">(Son of <b>Mr. Shaik Jabiulla</b>)<br>(Grand son of <b>Janab Shaik Khasim Saheb (Late)</b>)</p>
-    <div class="gold-line"></div>
-    <div class="with">With</div>
-    <div class="gold-line"></div>
-    <div class="big-name">Dr. Noor-e-Ayeen, <span class="qual">BDS</span></div>
-    <p class="family">(Eldest daughter of <b>Mrs. &amp; Mr. Janab Shaik Karimulla</b>, SMR. Jewellers<br>Mohammed Colony, Badvel, Kadapa-Dist.)</p>
-  </div>
-</section>
-
-<section>
-  <h2>Save The Date</h2>
-  <p><span class="insha">Insha - Allah</span></p>
-
-  <div class="card">
-    <h3>Shukrana</h3>
-    <p class="date">Friday, 25-12-2026<br>at 9:00 p.m.</p>
-    <p class="place">📍 <b>Raja Rani Mahal</b><br>Rayachoti Road, Kadapa, Andhra Pradesh</p>
-    <a class="button map" href="https://www.google.com/maps/search/?api=1&query=Raja+Rani+Mahal+Rayachoti+Road+Kadapa+Andhra+Pradesh" target="_blank">📍 View Location</a>
-  </div>
-
-  <div class="card">
-    <h3>Nikah &amp; Walima</h3>
-    <p class="date">Saturday, 26-12-2026</p>
-    <p class="place">📍 <b>Raja Rani Mahal</b><br>Rayachoti Road, Kadapa, Andhra Pradesh</p>
-    <a class="button map" href="https://www.google.com/maps/search/?api=1&query=Raja+Rani+Mahal+Rayachoti+Road+Kadapa+Andhra+Pradesh" target="_blank">📍 View Location</a>
-  </div>
-</section>
-
-<section>
-  <h2>Countdown</h2>
-  <p class="solicit">Counting the moments until our Nikah</p>
-  <div id="countdown">
-    <div class="box"><span id="days">00</span><small>Days</small></div>
-    <div class="box"><span id="hours">00</span><small>Hours</small></div>
-    <div class="box"><span id="minutes">00</span><small>Minutes</small></div>
-    <div class="box"><span id="seconds">00</span><small>Seconds</small></div>
-  </div>
-</section>
-
-<section>
-  <h2>RSVP</h2>
-  <p class="solicit">Your presence will make our day more special.<br>Please tap below to confirm on WhatsApp.</p>
-  <a class="button whatsapp" href="https://wa.me/919381786287?text=Assalamu%20Alaikum%2C%20I%20will%20attend%20the%20wedding%20In%20Sha%20Allah" target="_blank" aria-label="RSVP on WhatsApp">
-    <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.9 5.1 2.4 7.1L4.8 28l6.2-1.6c1.5.8 3.2 1.2 5 1.2 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.6 0-3.1-.4-4.5-1.2l-.3-.2-3.4.9.9-3.3-.2-.3c-1-1.5-1.5-3.2-1.5-5C7 10.6 11 6.7 16 6.7s9 3.9 9 8.7-4 9.4-9 9.4zm5-6.6c-.3-.1-1.6-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-2.8-1.4-4.6-2.5-6.4-5.6-.5-.8.5-.8 1.3-2.5.1-.3 0-.5 0-.6l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/></svg>
-    RSVP on WhatsApp
-  </a>
-</section>
-
-<section>
-  <p class="dua">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا<br>وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
-  <p class="solicit">May Allah bless you both and unite you in goodness.</p>
-  <p class="blessing">With Your All Blessings,<br>Shaik Imran &amp; Dr. Noor-e-Ayeen</p>
-  <p class="bold" style="margin-top:20px">Jazakumullah Khairan 🤲</p>
-</section>
-
-<script>
-function openInvitation(){
-  document.getElementById('cover').classList.add('open');
-  window.scrollTo(0,0);
-  createPetals();
-}
-function createPetals(){
-  const flowers=['🌸','🌺','✨','💐'];
-  for(let i=0;i<26;i++){
-    const p=document.createElement('div');
-    p.className='petal';
-    p.innerText=flowers[Math.floor(Math.random()*flowers.length)];
-    p.style.left=Math.random()*100+'vw';
-    p.style.fontSize=(16+Math.random()*18)+'px';
-    p.style.animationDuration=(6+Math.random()*7)+'s';
-    p.style.animationDelay=(Math.random()*5)+'s';
-    document.body.appendChild(p);
-  }
-}
-const target=new Date('2026-12-26T10:00:00').getTime();
-setInterval(function(){
-  const diff=target-new Date().getTime();
-  if(diff<0)return;
-  document.getElementById('days').innerText=Math.floor(diff/(1000*60*60*24));
-  document.getElementById('hours').innerText=Math.floor(diff/(1000*60*60)%24);
-  document.getElementById('minutes').innerText=Math.floor(diff/(1000*60)%60);
-  document.getElementById('seconds').innerText=Math.floor(diff/1000%60);
-},1000);
-</script>
-</body>
-</html>
+.petal{position:fixed;top:-30px;z-index:5;pointer-events:none
