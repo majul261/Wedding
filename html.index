@@ -1,0 +1,19 @@
+<section>
+  <h2>Save The Date</h2>
+
+  <div class="card">
+    <h3>🤲 Shukrana</h3>
+    <p class="date">Friday, 25 December 2026</p>
+    <p>📍 Raja Rani Mahal</p>
+    <p>Rayachoti Road, Kadapa, Andhra Pradesh</p>
+    <a class="button map" href="https://www.google.com/maps/search/?api=1&query=Raja+Rani+Mahal+Rayachoti+Road+Kadapa+Andhra+Pradesh" target="_blank">📍 View Location</a>
+  </div>
+
+  <div class="card">
+    <h3>🕌 Nikah & Walima</h3>
+    <p class="date">Saturday, 26 December 2026</p>
+    <p>📍 Raja Rani Mahal</p>
+    <p>Rayachoti Road, Kadapa, Andhra Pradesh</p>
+    <a class="button map" href="https://www.google.com/maps/search/?api=1&query=Raja+Rani+Mahal+Rayachoti+Road+Kadapa+Andhra+Pradesh" target="_blank">📍 View Location</a>
+  </div>
+</section>
